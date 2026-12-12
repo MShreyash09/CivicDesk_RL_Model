@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/MShreyash09/CivicDesk_RL_Model/main/assets/civic_desk_logo.png" alt="Civic Desk Logo" width="150" />
 </div>
 
-# 🏛️ Civic Desk: Multi-Modal Agentic Dispatch
+# 🏛️ Civic Desk: Multi-Modal Agentic Dispatch for public service commutes
 > **Next-Generation Heterogeneous Reinforcement Learning for Municipal daily task Operations**
 
 ![City Command Center](https://raw.githubusercontent.com/MShreyash09/CivicDesk_RL_Model/main/assets/civic_desk_hero.png)
